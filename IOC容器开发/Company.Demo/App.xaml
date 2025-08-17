@@ -1,0 +1,6 @@
+﻿<mvvm:ApplicationBase
+    x:Class="Company.Demo.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:Company.Demo"
+    xmlns:mvvm="clr-namespace:ToolKit.MVVM;assembly=ToolKit.MVVM" />

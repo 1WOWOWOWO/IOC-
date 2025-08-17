@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Company.Application.Data\Company.Application.Data.csproj" />
+    <ProjectReference Include="..\Company.Core\Company.Core.csproj" />
+    <ProjectReference Include="..\Company.Database.MySql\Company.Database.MySql.csproj" />
+    <ProjectReference Include="..\Company.Database\Company.Database.csproj" />
+    <ProjectReference Include="..\Company.Databse.Sqllite\Company.Database.Sqllite.csproj" />
+    <ProjectReference Include="..\Company.Share\Company.Share.csproj" />
+    <ProjectReference Include="..\ToolKit.MVVM\ToolKit.MVVM.csproj" />
+  </ItemGroup>
+
+</Project>
